@@ -104,9 +104,27 @@
     window.scrollTo({ top: Math.max(0, y), behavior: reduce ? 'auto' : 'smooth' });
   }
 
+  /* the festive scene REPLACES the site's own hero for the season (no double hero, Saeed 12-10) */
+  var swapped = null;
+  function replaceHero(h, sel) {
+    var hero = document.querySelector(sel);
+    if (!hero || !hero.parentNode) return false;
+    hero.parentNode.insertBefore(h, hero);
+    swapped = { el: hero, disp: hero.style.display, id: hero.id };
+    hero.style.display = 'none';
+    if (hero.id) { hero.removeAttribute('id'); h.id = swapped.id; }
+    return true;
+  }
+  function restoreHero() {
+    if (!swapped) return;
+    swapped.el.style.display = swapped.disp;
+    if (swapped.id) { host.removeAttribute('id'); swapped.el.id = swapped.id; }
+    swapped = null;
+  }
+
   function apply(p, fromCountdown) {
     cur = p;
-    if (!p) { host.remove(); return false; }
+    if (!p) { restoreHero(); host.remove(); return false; }
     host.setAttribute('data-phase', p.id);
     D.show(p);
     if (C.fx && !reduce && p.id === 'newyear' && (fromCountdown || preview || !get('sessionStorage', 'axf-fw' + p.year))) {
@@ -123,7 +141,7 @@
     root = host.attachShadow({ mode: 'open' });
     K = { C: C, A: A, root: root, host: host, mk: mk, esc: esc, pad: pad, left: left, now: now, today: today,
       reduce: reduce, preview: preview, asset: asset, font: font, fontsReady: fontsReady, layer: layer,
-      headerH: headerH, next: next, hoursList: hoursList, get: get, put: put };
+      headerH: headerH, next: next, hoursList: hoursList, get: get, put: put, replaceHero: replaceHero };
     D = DESIGN(K);
     var st = mk('style');
     st.textContent = ':host{all:initial;display:block;position:relative;contain:paint;-webkit-text-size-adjust:100%}*{box-sizing:border-box}' + D.css;
@@ -187,7 +205,7 @@
     function place(h) {
       var m = document.querySelector('main#top') || document.querySelector('main');
       var hd = document.querySelector('#siteHeader');
-      if (m) m.insertBefore(h, m.firstChild); else if (hd) hd.insertAdjacentElement('afterend', h); else document.body.insertBefore(h, document.body.firstChild);
+      if (K.replaceHero(h, 'main .hero')) {} else if (m) m.insertBefore(h, m.firstChild); else if (hd) hd.insertAdjacentElement('afterend', h); else document.body.insertBefore(h, document.body.firstChild);
       function hh() { h.style.setProperty('--hh', K.headerH('#siteHeader') + 'px'); }
       hh(); addEventListener('resize', hh);
     }
