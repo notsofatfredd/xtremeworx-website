@@ -11,13 +11,13 @@
 <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
 <meta property="og:title" content="Xtreme WorX — For The Xtreemist" />
 <meta property="og:description" content="Premium vehicle care, PPF, headlight restoration, vehicle tinting and architectural glass tinting in Lansdowne, Cape Town." />
-<meta property="og:image" content="/assets/og-image.jpg" />
+<meta property="og:image" content="./assets/og-image.jpg" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://xtremeworx.co.za/" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Xtreme WorX — For The Xtreemist" />
 <meta name="twitter:description" content="Premium vehicle care, PPF, headlight restoration, vehicle tinting and architectural glass tinting in Lansdowne, Cape Town." />
-<meta name="twitter:image" content="/assets/og-image.jpg" />
+<meta name="twitter:image" content="./assets/og-image.jpg" />
 <link rel="canonical" href="https://xtremeworx.co.za/" />
 <script type="application/ld+json">
 {
@@ -37,7 +37,7 @@
     "addressCountry": "ZA"
   },
   "sameAs": ["https://instagram.com/xtreme_worx_za"],
-  "priceRange": "R60 - R500",
+  "priceRange": "R60 - R4,000",
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
@@ -76,12 +76,13 @@
     </a>
     <nav class="nav-links">
       <a href="#services">Services</a>
+      <a href="#prices">Prices</a>
       <a href="#gallery">Gallery</a>
       <a href="#specials">Specials</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="nav-actions">
-      <a class="btn btn-primary" href="https://book.xtremeworx.co.za/book">Book Now <span class="btn-arrow">→</span></a>
+      <div class="nav-facts"><span class="nav-hours" data-hours-today>Mon to Fri 08:00 to 17:00, Sat and Sun 08:00 to 15:00</span><a class="nav-call" href="tel:+27732310511">073 231 0511</a></div>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
     </div>
   </div>
@@ -89,6 +90,7 @@
 
 <nav class="mobile-nav" id="mobileNav">
   <a href="#services">Services</a>
+  <a href="#prices">Prices</a>
   <a href="#gallery">Gallery</a>
   <a href="#specials">Specials</a>
   <a href="#contact">Contact</a>
@@ -109,10 +111,38 @@
           <span class="sr-only">Xtreme WorX — Premium Detailing, Ceramic Coating, Window Tinting &amp; Car Wash in Lansdowne, Cape Town</span>
           <img src="./assets/xw-logo-secondary.png" srcset="./assets/xw-logo-secondary-680.png 680w, ./assets/xw-logo-secondary.png 1000w" sizes="340px" alt="Xtreme WorX — For The Xtreemist" />
         </h1>
+        <p class="hero-line">Car wash and detailing, Lansdowne</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="https://book.xtremeworx.co.za/book">Book Detailing &amp; PPF <span class="btn-arrow">→</span></a>
-          <a class="btn btn-ghost" href="https://book.xtremeworx.co.za/queue">Join The Wash Queue</a>
+          <a class="btn btn-primary" href="https://book.xtremeworx.co.za/queue">Join The Wash Queue <span class="btn-arrow">→</span></a>
           <a class="btn btn-ghost" href="#gallery">See The Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ticket-section" id="wash-ticket" aria-labelledby="ticket-h">
+    <div class="wrap">
+      <div class="ticket">
+        <div class="ticket-main">
+          <h2 id="ticket-h">Wash prices</h2>
+          <table class="ticket-table">
+            <thead>
+              <tr><th scope="col"><span class="sr-only">Service</span></th><th scope="col" class="ticket-col">Car</th><th scope="col" class="ticket-col">SUV</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Wash &amp; Go</th><td class="ticket-col">R60</td><td class="ticket-col">R70</td></tr>
+              <tr><th scope="row">Wash, Dry &amp; Vacuum</th><td class="ticket-col">R150</td><td class="ticket-col">R200</td></tr>
+              <tr><th scope="row">Xtreme Wash<span class="ticket-note">Wash, dry and vacuum with the last touch</span></th><td class="ticket-col">R200</td><td class="ticket-col">R250</td></tr>
+              <tr><th scope="row">Engine Bay Clean<span class="ticket-note">Performed at the customer's own risk</span></th><td class="ticket-col">R150</td><td class="ticket-col">R200</td></tr>
+              <tr><th scope="row">Headlight Restoration</th><td class="ticket-col ticket-one" colspan="2">R350</td></tr>
+            </tbody>
+          </table>
+          <a class="ticket-all" href="#prices">All prices: polish, ceramic coating, tinting and more <span class="btn-arrow">→</span></a>
+        </div>
+        <div class="ticket-stub">
+          <div class="ticket-uber"><span class="ticket-uber-fig">R70</span><p><b>Uber Special</b>Full exterior wash, for Uber &amp; Uber Black drivers. Cards available, ask in store.</p></div>
+          <a class="btn btn-primary" href="https://book.xtremeworx.co.za/queue">Join The Wash Queue <span class="btn-arrow">→</span></a>
         </div>
       </div>
     </div>
@@ -125,7 +155,7 @@
           <div class="special-price">R70</div>
           <div class="special-copy">
             <h3>Uber Special</h3>
-            <p>Full exterior wash, R70 — for Uber &amp; Uber Black drivers. Ask in-bay for details.</p>
+            <p>Full exterior wash, R70 — for Uber &amp; Uber Black drivers. Cards available, ask in store.</p>
           </div>
         </div>
         <a class="btn btn-primary" href="https://book.xtremeworx.co.za/queue">Join The Wash Queue <span class="btn-arrow">→</span></a>
@@ -155,6 +185,74 @@
         <div class="reel-card">
           <video src="./assets/gallery/carwash/video/xw-carwash-hero-loop.mp4" poster="./assets/gallery/carwash/video/poster-xw-carwash-hero-loop.jpg" data-lazy-video preload="none" muted loop playsinline></video>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" class="prices-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Prices</h2>
+          <p class="section-sub">Rand, per vehicle. Washes join the queue, detailing is booked online.</p>
+        </div>
+      </div>
+
+      <div class="price-boards">
+        <div class="price-plate">
+          <h3 class="price-plate-title" id="price-wash">Car Wash</h3>
+          <table class="price-table" aria-labelledby="price-wash">
+            <thead>
+              <tr><th scope="col"><span class="sr-only">Service</span></th><th scope="col" class="price-col">Car</th><th scope="col" class="price-col">SUV</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Wash &amp; Go</th><td class="price-col">R60</td><td class="price-col">R70</td></tr>
+              <tr><th scope="row">Wash, Dry &amp; Vacuum</th><td class="price-col">R150</td><td class="price-col">R200</td></tr>
+              <tr><th scope="row">Xtreme Wash<span class="price-note">Wash, dry and vacuum with the last touch</span></th><td class="price-col">R200</td><td class="price-col">R250</td></tr>
+              <tr><th scope="row">Engine Bay Clean<span class="price-note">Performed at the customer's own risk</span></th><td class="price-col">R150</td><td class="price-col">R200</td></tr>
+              <tr><th scope="row">Headlight Restoration</th><td class="price-col price-one" colspan="2">R350</td></tr>
+            </tbody>
+          </table>
+          <a class="btn btn-primary" href="https://book.xtremeworx.co.za/queue">Join The Wash Queue <span class="btn-arrow">→</span></a>
+        </div>
+
+        <div class="price-plate">
+          <h3 class="price-plate-title" id="price-paint">Paint Correction &amp; Protection</h3>
+          <table class="price-table" aria-labelledby="price-paint">
+            <thead>
+              <tr><th scope="col"><span class="sr-only">Service</span></th><th scope="col" class="price-col">Price</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Clay Bar Treatment + Hand Polish<span class="price-note">Includes an Xtreme Wash</span></th><td class="price-col">R500</td></tr>
+              <tr><th scope="row">Stage 1 Polish</th><td class="price-col">R1,500</td></tr>
+              <tr><th scope="row">Stage 2 Polish</th><td class="price-col">R2,000</td></tr>
+              <tr><th scope="row">Stage 3 Polish</th><td class="price-col">R3,000</td></tr>
+              <tr><th scope="row">Ceramic Coating</th><td class="price-col">R4,000</td></tr>
+            </tbody>
+          </table>
+          <a class="btn btn-primary" href="https://book.xtremeworx.co.za/book">Book Detailing &amp; PPF <span class="btn-arrow">→</span></a>
+        </div>
+      </div>
+
+      <div class="price-special">
+        <div class="price-special-fig">R1,650</div>
+        <div class="price-special-copy">
+          <span class="service-badge">November Special</span>
+          <h3>Window Tinting</h3>
+          <p>Remove and apply. Old tint removed, new tint applied. November 2026 only.</p>
+        </div>
+        <a class="btn btn-primary" href="https://book.xtremeworx.co.za/book">Book Now <span class="btn-arrow">→</span></a>
+      </div>
+
+      <div class="price-quote">
+        <h3>Quote On Request</h3>
+        <ul>
+          <li>Paint Protection Film</li>
+          <li>Architectural Glass</li>
+          <li>Undercarriage Wash</li>
+          <li>Window Tinting, outside the special</li>
+        </ul>
+        <p><a href="mailto:info@xtremeworx.co.za">info@xtremeworx.co.za</a> <a href="tel:+27732310511">073 231 0511</a></p>
       </div>
     </div>
   </section>
@@ -281,15 +379,16 @@
       <div class="section-head">
         <div>
           <div class="section-kicker">Vehicle Care</div>
-          <h2 class="section-title">Headlights, Brought Back.</h2>
+          <h2 class="section-title">Headlights, back to clear</h2>
           <p class="section-sub">A focused restoration service for cloudy or weathered lenses, shown here with the supplied before-and-after vehicle reference.</p>
         </div>
       </div>
-      <div class="headlight-grid">
-        <figure class="headlight-shot"><img src="./assets/services/xw-headlight-before-left.jpeg" alt="Cloudy headlight before restoration, left side" loading="lazy" /><figcaption>Before / left lens</figcaption></figure>
-        <figure class="headlight-shot"><img src="./assets/services/xw-headlight-before-right.jpeg" alt="Cloudy headlight before restoration, right side" loading="lazy" /><figcaption>Before / right lens</figcaption></figure>
-        <figure class="headlight-shot is-after"><img src="./assets/services/xw-headlight-after.jpeg" alt="Clear headlight after restoration" loading="lazy" /><figcaption>After / restored clarity</figcaption></figure>
+      <div class="ba" id="headlightCompare">
+        <figure class="ba-pane ba-before"><img src="./assets/services/xw-headlight-compare-before.jpg" width="1000" height="750" alt="Cloudy headlight before restoration" loading="lazy" /><figcaption>Before</figcaption></figure>
+        <figure class="ba-pane ba-after"><img src="./assets/services/xw-headlight-compare-after.jpg" width="1000" height="750" alt="Restored clear headlight after restoration" loading="lazy" /><figcaption>After</figcaption></figure>
+        <div class="ba-handle" role="slider" tabindex="0" aria-orientation="horizontal" aria-label="Drag to compare the headlight before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% before, 50% after" hidden><span class="ba-knob" aria-hidden="true">&#8596;</span></div>
       </div>
+      <p class="ba-cap">Headlight Restoration R350</p>
     </div>
   </section>
 
