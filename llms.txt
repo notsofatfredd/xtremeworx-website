@@ -1,0 +1,37 @@
+# Xtreme WorX
+
+> Xtreme WorX is a car wash, detailing and vehicle protection business at 14B Induland Crescent, Lansdowne, Cape Town, South Africa. It offers car washes, detailing, ceramic coating, paint protection film, window tinting and headlight restoration.
+
+Phone and WhatsApp: 073 231 0511 (+27 73 231 0511)
+Email: info@xtremeworx.co.za
+Instagram: https://instagram.com/xtreme_worx_za
+Hours: Monday to Friday 08:00 to 17:00; Saturday and Sunday 08:00 to 15:00
+Wash queue: https://book.xtremeworx.co.za/queue
+Detailing, ceramic coating, PPF and headlight restoration bookings: https://book.xtremeworx.co.za/book
+
+## Services
+- [Car wash](https://xtremeworx.co.za/car-wash/): Wash & Go R60 car / R70 SUV; Wash, Dry & Vacuum R150 / R200; Xtreme Wash R200 / R250; Engine Bay Clean R150 / R200; Uber and Uber Black full exterior wash R70.
+- [Car detailing](https://xtremeworx.co.za/car-detailing/): Clay Bar Treatment + Hand Polish R500; Stage 1 Polish R1,500; Stage 2 R2,000; Stage 3 R3,000.
+- [Ceramic coating](https://xtremeworx.co.za/ceramic-coating/): R4,000.
+- [Paint protection film](https://xtremeworx.co.za/paint-protection-film/): quote on request.
+- [Window tinting](https://xtremeworx.co.za/window-tinting/): car tint in shades Clear, 50%, 35%, 20%, 15%, 5%, 99% UV rejection, 5-year warranty; glass tinting for homes, offices and commercial; quote on request.
+- [Headlight restoration](https://xtremeworx.co.za/headlight-restoration/): R350.
+
+## About and contact
+- [About](https://xtremeworx.co.za/about/)
+- [Gallery](https://xtremeworx.co.za/gallery/)
+- [Reviews](https://xtremeworx.co.za/reviews/)
+- [Contact](https://xtremeworx.co.za/contact/)
+- [Bookings](https://xtremeworx.co.za/bookings/)
+
+## Notes
+- Prices are in South African rand, per vehicle.
+- Mobile car wash is not available yet.
+```
+Keep prices in this file in step with the site.
+
+## Certifications
+
+- Feynlab Certified Installer, Tier-2 ceramic coatings (Feynlab SA, 2025)
+- Glossworx Detailing Training Course: paint decontamination, paint correction, Feynlab ceramic coating application (2025)
+- Automotive Window Tinting Masterclass, Sign Academy South Africa (2025)

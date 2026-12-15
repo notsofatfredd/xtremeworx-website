@@ -32,6 +32,17 @@
     });
   }
 
+  // Services dropdown: close on outside click or Escape.
+  var drop = document.querySelector("details.nav-drop");
+  if (drop) {
+    document.addEventListener("click", function (e) {
+      if (drop.open && !drop.contains(e.target)) { drop.open = false; }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && drop.open) { drop.open = false; drop.querySelector("summary").focus(); }
+    });
+  }
+
   // Reel videos are large, so each one loads and plays only when it is about to scroll into view,
   // and pauses when it leaves. Visitors who prefer reduced motion see the still poster only.
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

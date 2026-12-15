@@ -2,10 +2,86 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://xtremeworx.co.za/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://xtremeworx.co.za/assets/certs/xw-cert-feynlab-installer.jpg</image:loc></image:image>
-    <image:image><image:loc>https://xtremeworx.co.za/assets/certs/xw-cert-glossworx-detailing.jpg</image:loc></image:image>
-    <image:image><image:loc>https://xtremeworx.co.za/assets/certs/xw-cert-window-tint-masterclass.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/car-wash/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/car-detailing/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://xtremeworx.co.za/assets/certs/xw-cert-glossworx-detailing.jpg</image:loc>
+      <image:title>Glossworx Detailing Training Course: paint decontamination, paint correction and machine technique, Feynlab ceramic coating application</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/ceramic-coating/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://xtremeworx.co.za/assets/certs/xw-cert-feynlab-installer.jpg</image:loc>
+      <image:title>Feynlab Certified Installer, Tier-2 coatings</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/paint-protection-film/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/window-tinting/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://xtremeworx.co.za/assets/certs/xw-cert-window-tint-masterclass.jpg</image:loc>
+      <image:title>Automotive Window Tinting Masterclass</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/headlight-restoration/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/gallery/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/reviews/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/about/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/contact/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://xtremeworx.co.za/bookings/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
