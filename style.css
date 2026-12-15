@@ -848,60 +848,22 @@ section {
   grid-column: span 2;
 }
 
-/* Certificates */
-.certs-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.2rem;
-  align-items: stretch;
+/* Certificate note (quiet, for search) */
+.cert-note {
+  margin-top: 1.2rem;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--titanium);
 }
 
-.cert-card {
-  margin: 0;
-  border: 1px solid rgba(217, 222, 229, 0.12);
-  border-radius: var(--radius-md);
-  background: var(--carbon);
-  overflow: hidden;
+.cert-note a {
+  color: var(--titanium);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
-.cert-card a {
-  display: block;
-  aspect-ratio: 4 / 3;
-  background: var(--obsidian);
-  overflow: hidden;
-}
-
-.cert-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  transition: transform 0.4s ease;
-}
-
-.cert-card a:hover img {
-  transform: scale(1.04);
-}
-
-.cert-card figcaption {
-  padding: 1.2rem 1.4rem 1.4rem;
-}
-
-.cert-card h3 {
-  font-size: 0.95rem;
-  color: var(--hyper-blue);
-}
-
-.cert-card p {
-  margin-top: 0.5rem;
-  font-size: 0.85rem;
+.cert-note a:hover {
   color: var(--liquid-silver);
-  line-height: 1.5;
-}
-
-@media (max-width: 960px) {
-  .certs-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* Trust strip */

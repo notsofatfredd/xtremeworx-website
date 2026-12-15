@@ -4,7 +4,7 @@ Deploy this whole folder to `public_html/` via cPanel File Manager. `.htaccess` 
 
 ## Update log
 
-- **2026-12-15** — Added a "Trained & Certified" section after "How A Car Comes In": Niyaaz's three certificates (Feynlab Certified Installer Tier-2, Glossworx Detailing Training Course, Automotive Window Tinting Masterclass), photos in `assets/certs/`, each opens full size. Files changed: `index.html`, `style.css`, new `assets/certs/`.
+- **2026-12-15** — Niyaaz's three certificates (Feynlab Certified Installer Tier-2, Glossworx Detailing Training Course, Automotive Window Tinting Masterclass) added quietly for search and AI, not as a visible section (Saeed): one small muted line under "How A Car Comes In" linking the certificate photos in `assets/certs/`; a `founder` Person with three `hasCredential` entries plus `knowsAbout` in the home page structured data; "certified" and "Feynlab" added to the meta description; the certificate photos listed in `sitemap.xml` as images. Files changed: `index.html`, `style.css`, `sitemap.xml`, new `assets/certs/`.
 
 - **2026-11-17** — Added the price list to the home page: a new "Prices" section (car wash and paint prices per vehicle, the November window tinting special at R1,650, and a "Quote On Request" list) placed before Services, with a "Prices" link in the header and mobile menu. Structured-data `priceRange` is now R60 - R4,000. Files changed: `index.html` and `style.css`. Everything else is unchanged from the 2026-10-26 release.
 
