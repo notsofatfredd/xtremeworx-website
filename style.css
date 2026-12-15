@@ -848,21 +848,21 @@ section {
   grid-column: span 2;
 }
 
-/* Certificate note (quiet, for search) */
-.cert-note {
-  margin-top: 1.2rem;
-  font-size: 0.75rem;
-  line-height: 1.6;
+/* Service certificate line (quiet, for search) */
+.service-cert {
+  margin-top: 0.6rem;
+  font-size: 0.72rem;
+  line-height: 1.45;
   color: var(--titanium);
 }
 
-.cert-note a {
-  color: var(--titanium);
+.service-cert a {
+  color: inherit;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
-.cert-note a:hover {
+.service-cert a:hover {
   color: var(--liquid-silver);
 }
 
