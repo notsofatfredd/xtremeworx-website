@@ -2268,7 +2268,7 @@ img { height: auto; }
 .related-cards img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .related-cards a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(5, 5, 5, 0.88)); }
 .related-cards span { position: absolute; left: 1.2rem; bottom: 1rem; z-index: 1; font-family: "Rajdhani", sans-serif; font-weight: 700; font-size: 1.3rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--chrome-white); }
-.related-cards span::after { content: " \2192"; color: var(--hyper-blue); }
+.related-cards span::after { content: ""; display: inline-block; width: 0.95em; height: 0.95em; margin-left: 0.4em; vertical-align: -0.12em; background: var(--hyper-blue); -webkit-mask: url("/assets/icons/arrow.svg") center / contain no-repeat; mask: url("/assets/icons/arrow.svg") center / contain no-repeat; }
 .related-cards a:hover img, .related-cards a:focus-visible img { transform: scale(1.05); }
 .related-cards a:focus-visible { outline: 2px solid var(--hyper-blue); outline-offset: 3px; }
 
@@ -2390,8 +2390,8 @@ img { height: auto; }
 .does-card--yes h3 { color: var(--hyper-blue); }
 .does-card ul { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
 .does-card li { position: relative; padding-left: 1.6rem; color: var(--liquid-silver); line-height: 1.5; }
-.does-card li::before { content: "\2715"; position: absolute; left: 0; color: rgba(217, 222, 229, 0.5); font-size: 0.85rem; }
-.does-card--yes li::before { content: "\2713"; color: var(--hyper-blue); }
+.does-card li::before { content: ""; position: absolute; left: 0; top: 0.28em; width: 0.95em; height: 0.95em; background: rgba(217, 222, 229, 0.5); -webkit-mask: url("/assets/icons/cross.svg") center / contain no-repeat; mask: url("/assets/icons/cross.svg") center / contain no-repeat; }
+.does-card--yes li::before { background: var(--hyper-blue); -webkit-mask-image: url("/assets/icons/check.svg"); mask-image: url("/assets/icons/check.svg"); }
 .does-card a { color: var(--chrome-white); }
 .photo-band { padding: 0; height: clamp(260px, 38vw, 520px); overflow: hidden; }
 .photo-band img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block; }
@@ -2546,3 +2546,34 @@ img { height: auto; }
   .services-grid::-webkit-scrollbar { display: none; }
   .services-grid .service-card { scroll-snap-align: start; }
 }
+
+/* Headlight slider: XW emblem badge instead of the arrow glyph */
+.ba-knob--badge {
+  background: radial-gradient(circle at 50% 35%, #1b2433 0%, #0a0d12 70%) ;
+  border-color: var(--hyper-blue);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18) inset, 0 0 18px rgba(21, 101, 255, 0.55), 0 6px 16px rgba(0, 0, 0, 0.6);
+}
+.ba-knob--badge::after {
+  content: "";
+  width: 72%;
+  aspect-ratio: 120 / 38;
+  background: url("/assets/xw-mark-badge.png") center / contain no-repeat;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.7));
+}
+.hl-ba .ba-knob--badge { width: 62px; height: 62px; margin: -31px 0 0 -31px; }
+
+/* Drawn icons (no text symbols anywhere, so nothing can render as an emoji) */
+.btn-arrow { display: inline-block; width: 1.05em; height: 1.05em; vertical-align: -0.17em; background: currentColor; -webkit-mask: url("/assets/icons/arrow.svg") center / contain no-repeat; mask: url("/assets/icons/arrow.svg") center / contain no-repeat; }
+.burger, .burger::before, .burger::after { display: block; width: 18px; height: 2px; border-radius: 2px; background: currentColor; transition: transform 0.2s ease, background 0.2s ease; }
+.burger { position: relative; }
+.burger::before, .burger::after { content: ""; position: absolute; left: 0; }
+.burger::before { top: -6px; }
+.burger::after { top: 6px; }
+.nav-toggle[aria-expanded="true"] .burger { background: transparent; }
+.nav-toggle[aria-expanded="true"] .burger::before { transform: translateY(6px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .burger::after { transform: translateY(-6px) rotate(-45deg); }
+.lightbox-btn { display: grid; place-items: center; }
+.lightbox-btn::before { content: ""; width: 20px; height: 20px; background: currentColor; -webkit-mask: url("/assets/icons/arrow.svg") center / contain no-repeat; mask: url("/assets/icons/arrow.svg") center / contain no-repeat; }
+.lightbox-prev::before { transform: scaleX(-1); }
+.lightbox-close::before { -webkit-mask-image: url("/assets/icons/cross.svg"); mask-image: url("/assets/icons/cross.svg"); }
+@media (prefers-reduced-motion: reduce) { .burger, .burger::before, .burger::after { transition: none; } }

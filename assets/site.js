@@ -20,14 +20,12 @@
     navToggle.addEventListener("click", function () {
       var isOpen = mobileNav.classList.toggle("is-open");
       navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-      navToggle.textContent = isOpen ? "✕" : "☰";
     });
 
     mobileNav.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
         mobileNav.classList.remove("is-open");
         navToggle.setAttribute("aria-expanded", "false");
-        navToggle.textContent = "☰";
       });
     });
   }
@@ -54,9 +52,9 @@
     box.className = "lightbox";
     box.setAttribute("aria-label", "Photo viewer");
     box.innerHTML = '<p class="lightbox-cap"></p>' +
-      '<button type="button" class="lightbox-btn lightbox-prev" aria-label="Previous photo">&#8592;</button>' +
-      '<button type="button" class="lightbox-btn lightbox-next" aria-label="Next photo">&#8594;</button>' +
-      '<button type="button" class="lightbox-btn lightbox-close" aria-label="Close">&#10005;</button>';
+      '<button type="button" class="lightbox-btn lightbox-prev" aria-label="Previous photo"></button>' +
+      '<button type="button" class="lightbox-btn lightbox-next" aria-label="Next photo"></button>' +
+      '<button type="button" class="lightbox-btn lightbox-close" aria-label="Close"></button>';
     document.body.appendChild(box);
     var big = document.createElement("img"), cap = box.querySelector(".lightbox-cap"), at = 0;
     function show(i) {

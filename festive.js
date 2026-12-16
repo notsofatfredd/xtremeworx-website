@@ -1,6 +1,6 @@
 /*! AXIEL Festive · xtremeworx.co.za · 2026-12-10 · bespoke design
  *  Their own bay, dressed for the season: XW's real hero photo (hex ceiling over the M4), their glass panel and pill buttons, chrome SEASON'S GREETINGS / HAPPY HOLIDAYS, soft snowfall and warm twinkles on the bay lights. Replaces the hero until 8 Jan. Blue-white sparks at midnight.
- *  1–23 Dec greetings → 24–26 Dec Happy holidays → 27–31 Dec countdown → midnight → 1–7 Jan Happy New Year → off.
+ *  1–23 Dec greetings  to  24–26 Dec Happy holidays  to  27–31 Dec countdown  to  midnight  to  1–7 Jan Happy New Year  to  off.
  *  Preview: ?festive=festive|christmas|countdown|midnight|newyear (or off). */
 (function () {
   'use strict';
@@ -303,7 +303,7 @@
       els.eb.textContent = C[0];
       els.big.innerHTML = '<span>' + K.esc(C[1]) + '</span><span>' + K.esc(C[2]) + '</span>';
       els.lede.textContent = C[3];
-      els.go.innerHTML = K.esc(C[4]) + ' <span aria-hidden="true">→</span>';
+      els.go.innerHTML = K.esc(C[4]) + ' <svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" style="vertical-align:-0.15em"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
       els.info.innerHTML = infoHtml(p); els.info.hidden = !els.info.innerHTML;
       var cd = p.id === 'countdown';
       els.cd.hidden = !cd;
