@@ -9,6 +9,17 @@
   RewriteEngine On
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Short links for social posts: xtremeworx.co.za/tint etc. land on the service page,
+  # tagged so Google Analytics shows which service's posts bring visits. 302 so a target can change later.
+  RewriteRule ^tint/?$ /window-tinting/?utm_source=social&utm_medium=post&utm_campaign=tint [R=302,L,NC]
+  RewriteRule ^detail/?$ /car-detailing/?utm_source=social&utm_medium=post&utm_campaign=detail [R=302,L,NC]
+  RewriteRule ^detailing/?$ /car-detailing/?utm_source=social&utm_medium=post&utm_campaign=detail [R=302,L,NC]
+  RewriteRule ^wash/?$ /car-wash/?utm_source=social&utm_medium=post&utm_campaign=wash [R=302,L,NC]
+  RewriteRule ^ceramic/?$ /ceramic-coating/?utm_source=social&utm_medium=post&utm_campaign=ceramic [R=302,L,NC]
+  RewriteRule ^ppf/?$ /paint-protection-film/?utm_source=social&utm_medium=post&utm_campaign=ppf [R=302,L,NC]
+  RewriteRule ^headlights/?$ /headlight-restoration/?utm_source=social&utm_medium=post&utm_campaign=headlights [R=302,L,NC]
+  RewriteRule ^book/?$ /bookings/?utm_source=social&utm_medium=post&utm_campaign=book [R=302,L,NC]
 </IfModule>
 
 # No directory browsing
