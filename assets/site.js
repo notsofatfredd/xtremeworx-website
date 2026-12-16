@@ -43,6 +43,58 @@
     });
   }
 
+  // Gallery viewer: tap a photo to see it large; arrows or swipe to move, Esc or tap outside to close.
+  var walls = document.querySelectorAll("[data-lightbox]");
+  if (walls.length && window.HTMLDialogElement) {
+    var shots = [];
+    walls.forEach(function (wall) {
+      wall.querySelectorAll("figure img").forEach(function (img) { shots.push(img); });
+    });
+    var box = document.createElement("dialog");
+    box.className = "lightbox";
+    box.setAttribute("aria-label", "Photo viewer");
+    box.innerHTML = '<p class="lightbox-cap"></p>' +
+      '<button type="button" class="lightbox-btn lightbox-prev" aria-label="Previous photo">&#8592;</button>' +
+      '<button type="button" class="lightbox-btn lightbox-next" aria-label="Next photo">&#8594;</button>' +
+      '<button type="button" class="lightbox-btn lightbox-close" aria-label="Close">&#10005;</button>';
+    document.body.appendChild(box);
+    var big = document.createElement("img"), cap = box.querySelector(".lightbox-cap"), at = 0;
+    function show(i) {
+      at = (i + shots.length) % shots.length;
+      if (!big.parentNode) { box.insertBefore(big, cap); }
+      big.src = shots[at].currentSrc || shots[at].src;
+      big.alt = shots[at].alt;
+      cap.textContent = shots[at].alt;
+    }
+    shots.forEach(function (img, i) {
+      var fig = img.closest("figure");
+      fig.tabIndex = 0;
+      fig.setAttribute("role", "button");
+      fig.setAttribute("aria-label", "View larger: " + img.alt);
+      function open() { show(i); box.showModal(); }
+      fig.addEventListener("click", open);
+      fig.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+      });
+    });
+    box.querySelector(".lightbox-prev").addEventListener("click", function () { show(at - 1); });
+    box.querySelector(".lightbox-next").addEventListener("click", function () { show(at + 1); });
+    box.querySelector(".lightbox-close").addEventListener("click", function () { box.close(); });
+    box.addEventListener("click", function (e) { if (e.target === box) { box.close(); } });
+    box.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { show(at - 1); }
+      if (e.key === "ArrowRight") { show(at + 1); }
+    });
+    var startX = null;
+    box.addEventListener("touchstart", function (e) { startX = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener("touchend", function (e) {
+      if (startX === null) { return; }
+      var dx = e.changedTouches[0].clientX - startX;
+      if (Math.abs(dx) > 50) { show(dx < 0 ? at + 1 : at - 1); }
+      startX = null;
+    });
+  }
+
   // Reel videos are large, so each one loads and plays only when it is about to scroll into view,
   // and pauses when it leaves. Visitors who prefer reduced motion see the still poster only.
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

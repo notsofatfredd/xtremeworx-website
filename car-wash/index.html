@@ -106,6 +106,14 @@
     },
     {
       "@type": "Question",
+      "name": "Will a wash scratch my paint?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Scratches come from grit dragged across the paint. The car is foamed first, which loosens dirt before anything touches it. Fine swirls from years of washing are taken out by machine polishing: see car detailing."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "How much is the Uber special?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -193,9 +201,9 @@
 </nav>
 
 <main id="top">
-  <section class="page-hero">
+  <section class="page-hero page-hero--video">
     <div class="page-hero-media">
-      <img src="/assets/gallery/carwash/xw-carwash-general-m2-golf.jpg" alt="A white BMW M2 parked in the Xtreme WorX wash bay in Lansdowne, with a VW Golf being washed behind it" fetchpriority="high" width="1600" height="1200">
+      <video src="/assets/gallery/carwash/video/xw-carwash-hero-loop.mp4" poster="/assets/gallery/carwash/video/poster-xw-carwash-hero-loop.jpg" aria-label="A car being washed in the Xtreme WorX bay" data-lazy-video preload="none" muted loop playsinline></video>
     </div>
     <div class="hero-scrim"></div>
     <div class="wrap page-hero-content">
@@ -206,33 +214,44 @@
         <a class="btn btn-primary" href="https://book.xtremeworx.co.za/queue">Join the wash queue <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
         <a class="btn btn-ghost" href="tel:+27732310511">Call 073 231 0511</a>
       </div>
+      <ul class="hero-facts">
+        <li><strong>R60</strong><span>Washes from</span></li>
+        <li><strong>R70</strong><span>Uber Special</span></li>
+        <li><strong>No booking</strong><span>Join the queue online</span></li>
+      </ul>
     </div>
   </section>
 
   <section id="prices">
     <div class="wrap">
       <div class="section-head"><div><h2 class="section-title">Wash prices</h2><p class="section-sub">Rand, per vehicle.</p></div></div>
-      <div class="price-boards">
-        <div class="price-plate">
-          <h3 class="price-plate-title" id="price-wash">Washes</h3>
-          <table class="price-table" aria-labelledby="price-wash">
-            <thead><tr><th scope="col"><span class="sr-only">Wash</span></th><th scope="col" class="price-col">Car</th><th scope="col" class="price-col">SUV</th></tr></thead>
+      <div class="board-grid">
+        <div class="board">
+          <table class="board-table" aria-label="Wash prices">
+            <thead><tr><th scope="col"><span class="sr-only">Wash</span></th><th scope="col">Car</th><th scope="col">SUV</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Wash &amp; Go</th><td class="price-col">R60</td><td class="price-col">R70</td></tr>
-              <tr><th scope="row">Wash, Dry &amp; Vacuum</th><td class="price-col">R150</td><td class="price-col">R200</td></tr>
-              <tr><th scope="row">Xtreme Wash<span class="price-note">Wash, dry and vacuum with the last touch</span></th><td class="price-col">R200</td><td class="price-col">R250</td></tr>
-              <tr><th scope="row">Engine Bay Clean<span class="price-note">Done at the customer's own risk</span></th><td class="price-col">R150</td><td class="price-col">R200</td></tr>
+              <tr><th scope="row">Wash &amp; Go</th><td>R60</td><td>R70</td></tr>
+              <tr><th scope="row">Wash, Dry &amp; Vacuum</th><td>R150</td><td>R200</td></tr>
+              <tr><th scope="row">Xtreme Wash<span class="board-note">Wash, dry and vacuum with the last touch</span></th><td>R200</td><td>R250</td></tr>
+              <tr><th scope="row">Engine Bay Clean<span class="board-note">Done at the customer's own risk</span></th><td>R150</td><td>R200</td></tr>
             </tbody>
           </table>
-          <a class="btn btn-primary" href="https://book.xtremeworx.co.za/queue">Join the wash queue <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
+          <div class="board-foot"><a class="btn btn-primary" href="https://book.xtremeworx.co.za/queue">Join the wash queue <span class="btn-arrow" aria-hidden="true">&rarr;</span></a></div>
         </div>
-        <div class="price-plate">
-          <h3 class="price-plate-title">Also here</h3>
-          <ul class="plain-list">
-            <li><strong>Uber Special, R70.</strong> Full exterior wash for Uber and Uber Black drivers. A standing special; cards are available, ask in store.</li>
-            <li><strong>Undercarriage Wash.</strong> Quote on request.</li>
-            <li><strong>Headlight restoration, R350.</strong> See <a href="/headlight-restoration/">headlight restoration</a>.</li>
-          </ul>
+        <div class="board-side">
+          <div class="side-card side-card--blue">
+            <span class="side-big">R70</span>
+            <h3>Uber Special</h3>
+            <p>Full exterior wash for Uber and Uber Black drivers. A standing special; cards are available, ask in store.</p>
+          </div>
+          <div class="side-card">
+            <h3>Undercarriage Wash</h3>
+            <p>Quote on request.</p>
+          </div>
+          <a class="side-card side-card--link" href="/headlight-restoration/">
+            <img src="/assets/services/xw-headlight-hero-after.jpg" alt="" loading="lazy" width="880" height="528">
+            <span><strong>Headlight restoration, R350.</strong> See headlight restoration <span aria-hidden="true">&rarr;</span></span>
+          </a>
         </div>
       </div>
     </div>
@@ -241,29 +260,17 @@
   <section class="specials" id="queue">
     <div class="wrap">
       <div class="section-head"><div><h2 class="section-title">How the queue works</h2></div></div>
-      <div class="process-list">
-        <div class="process-item"><span class="process-num">1</span><h3>Open the queue</h3><p>Open book.xtremeworx.co.za/queue on your phone.</p></div>
-        <div class="process-item"><span class="process-num">2</span><h3>Join</h3><p>Join the queue. No personal details needed.</p></div>
-        <div class="process-item"><span class="process-num">3</span><h3>Earn rewards</h3><p>Add a mobile number or email if you want XW Rewards.</p></div>
-        <div class="process-item"><span class="process-num">4</span><h3>Drive in</h3><p>Drive in when your turn comes.</p></div>
-      </div>
-      <div class="special-card special-card--gap">
-        <div class="special-text">
-          <div class="special-price">R70</div>
-          <div class="special-copy">
-            <h3>Uber Special</h3>
-            <p>Full exterior wash for Uber and Uber Black drivers. Cards available, ask in store.</p>
-          </div>
-        </div>
-        <a class="btn btn-primary" href="https://book.xtremeworx.co.za/queue">Join the wash queue <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
-      </div>
-      <div class="special-card">
-        <div class="special-text">
-          <div class="special-price">+1</div>
-          <div class="special-copy">
-            <h3>XW Rewards</h3>
-            <p>Every wash counts toward your rewards. Joining the queue needs no personal details, but to earn rewards leave your mobile number or email when you join. Ask in-bay for the current reward.</p>
-          </div>
+      <ol class="steps">
+        <li><span class="step-num" aria-hidden="true">01</span><h3>Open the queue</h3><p>Open book.xtremeworx.co.za/queue on your phone.</p></li>
+        <li><span class="step-num" aria-hidden="true">02</span><h3>Join</h3><p>Join the queue. No personal details needed.</p></li>
+        <li><span class="step-num" aria-hidden="true">03</span><h3>Earn rewards</h3><p>Add a mobile number or email if you want XW Rewards.</p></li>
+        <li><span class="step-num" aria-hidden="true">04</span><h3>Drive in</h3><p>Drive in when your turn comes.</p></li>
+      </ol>
+      <div class="rewards-card">
+        <span class="rewards-mark" aria-hidden="true">+1</span>
+        <div>
+          <h3>XW Rewards</h3>
+          <p>Every wash counts toward your rewards. Joining the queue needs no personal details, but to earn rewards leave your mobile number or email when you join. Ask in-bay for the current reward.</p>
         </div>
         <a class="btn btn-primary" href="https://book.xtremeworx.co.za/queue">Join the wash queue <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
       </div>
@@ -273,27 +280,28 @@
   <section id="photos">
     <div class="wrap">
       <div class="section-head"><div><h2 class="section-title">From the bay</h2></div></div>
-      <div class="feature-grid">
-        <figure><img src="/assets/gallery/carwash/xw-carwash-uber-bmw3-foam.jpg" alt="A white BMW 3 Series covered in wash foam in the Xtreme WorX bay" width="1200" height="1600" loading="lazy"></figure>
-        <figure><img src="/assets/gallery/carwash/xw-carwash-general-ranger.jpg" alt="A silver Ford Ranger Wildtrak being rinsed in the Xtreme WorX bay" width="1200" height="1600" loading="lazy"></figure>
-        <figure><img src="/assets/gallery/carwash/xw-carwash-uber-bmw5-foam.jpg" alt="A BMW 5 Series covered in foam" width="1600" height="1785" loading="lazy"></figure>
-        <figure><img src="/assets/gallery/carwash/xw-carwash-uber-bmw3-clean-2.jpg" alt="A clean BMW 3 Series after a wash" width="1200" height="1600" loading="lazy"></figure>
-        <figure><img src="/assets/gallery/carwash/xw-carwash-hero-m4.jpg" alt="A BMW M4 in the wash bay" width="1200" height="1600" loading="lazy"></figure>
-      </div>
-      <div class="reels">
-        <div class="reel-card"><video src="/assets/gallery/carwash/video/xw-carwash-hero-loop.mp4" poster="/assets/gallery/carwash/video/poster-xw-carwash-hero-loop.jpg" aria-label="A car being washed in the bay" data-lazy-video preload="none" muted loop playsinline></video></div>
-        <div class="reel-card"><video src="/assets/gallery/carwash/video/xw-bay-reel-vertical.mp4" poster="/assets/gallery/carwash/video/poster-xw-bay-reel-vertical.jpg" aria-label="Xtreme WorX wash bay in action" data-lazy-video preload="none" muted loop playsinline></video></div>
-        <div class="reel-card"><video src="/assets/gallery/carwash/video/xw-bay-reel-shop.mp4" poster="/assets/gallery/carwash/video/poster-xw-bay-reel-shop.jpg" aria-label="The Xtreme WorX bay and shopfront" data-lazy-video preload="none" muted loop playsinline></video></div>
-        <div class="reel-card"><video src="/assets/gallery/carwash/video/xw-carwash-reel-gti.mp4" poster="/assets/gallery/carwash/video/poster-xw-carwash-reel-gti.jpg" aria-label="A VW Golf GTI being washed" data-lazy-video preload="none" muted loop playsinline></video></div>
+      <div class="bento bento--wash">
+        <div class="bento-item bento-tall"><video src="/assets/gallery/carwash/video/xw-bay-reel-shop.mp4" poster="/assets/gallery/carwash/video/poster-xw-bay-reel-shop.jpg" aria-label="A car covered in foam in the Xtreme WorX bay" data-lazy-video preload="none" muted loop playsinline></video></div>
+        <figure class="bento-item bento-wide"><img src="/assets/gallery/carwash/xw-carwash-uber-bmw3-foam.jpg" alt="A white BMW 3 Series covered in wash foam in the Xtreme WorX bay" loading="lazy" width="1200" height="1600"></figure>
+        <figure class="bento-item"><img src="/assets/gallery/carwash/xw-carwash-general-ranger.jpg" alt="A silver Ford Ranger Wildtrak being rinsed in the Xtreme WorX bay" loading="lazy" width="1200" height="1600"></figure>
+        <figure class="bento-item"><img src="/assets/gallery/carwash/xw-carwash-uber-bmw5-foam.jpg" alt="A BMW 5 Series covered in foam" loading="lazy" width="1600" height="1785"></figure>
+        <div class="bento-item bento-tall"><video src="/assets/gallery/carwash/video/xw-carwash-reel-gti.mp4" poster="/assets/gallery/carwash/video/poster-xw-carwash-reel-gti.jpg" aria-label="A VW Golf GTI being washed" data-lazy-video preload="none" muted loop playsinline></video></div>
+        <figure class="bento-item"><img src="/assets/gallery/carwash/xw-carwash-uber-bmw3-clean-2.jpg" alt="A clean BMW 3 Series after a wash" loading="lazy" width="1200" height="1600"></figure>
+        <figure class="bento-item"><img src="/assets/gallery/carwash/xw-carwash-hero-m4.jpg" alt="A BMW M4 in the wash bay" loading="lazy" width="1200" height="1600"></figure>
+        <figure class="bento-item bento-wide"><img src="/assets/gallery/carwash/xw-carwash-uber-bmw3-clean.jpg" alt="A clean BMW 3 Series in the Xtreme WorX bay" loading="lazy" width="1200" height="1600"></figure>
       </div>
     </div>
   </section>
 
   <section class="faq-section">
-    <div class="wrap">
-      <div class="section-head"><div><h2 class="section-title">Questions</h2></div></div>
+    <div class="wrap faq-split">
+      <div class="faq-aside">
+        <h2 class="section-title">Questions</h2>
+        <div class="faq-aside-cta"><a class="btn btn-ghost" href="tel:+27732310511">Call 073 231 0511</a></div>
+      </div>
       <div class="faq">
         <details><summary>How much is a wash?</summary><p>From R60 for a car and R70 for an SUV (Wash &amp; Go).</p></details>
+        <details><summary>Will a wash scratch my paint?</summary><p>Scratches come from grit dragged across the paint. The car is foamed first, which loosens dirt before anything touches it. Fine swirls from years of washing are taken out by machine polishing: see <a href="/car-detailing/">car detailing</a>.</p></details>
         <details><summary>How much is the Uber special?</summary><p>R70 for a full exterior wash, for Uber and Uber Black drivers.</p></details>
         <details><summary>Do I need to book?</summary><p>No. Join the queue at book.xtremeworx.co.za/queue.</p></details>
         <details><summary>When are you open?</summary><p>Monday to Friday 08:00 to 17:00, Saturday and Sunday 08:00 to 15:00.</p></details>
@@ -305,10 +313,10 @@
   <section class="related-section">
     <div class="wrap">
       <div class="section-head"><div><h2 class="section-title">More from the bay</h2></div></div>
-      <div class="related-list">
-        <a href="/car-detailing/">Car detailing</a>
-        <a href="/headlight-restoration/">Headlight restoration</a>
-        <a href="/contact/">Contact and hours</a>
+      <div class="related-cards">
+        <a href="/car-detailing/"><img src="/assets/gallery/xw-detail-m4-grey-tint.jpg" alt="" loading="lazy" width="825" height="1100"><span>Car detailing</span></a>
+        <a href="/headlight-restoration/"><img src="/assets/services/xw-headlight-hero-after.jpg" alt="" loading="lazy" width="880" height="528"><span>Headlight restoration</span></a>
+        <a href="/contact/"><img src="/assets/gallery/xw-shop-exterior.jpg" alt="" loading="lazy" width="1448" height="1086"><span>Contact and hours</span></a>
       </div>
     </div>
   </section>
